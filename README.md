@@ -18,10 +18,10 @@ Hospital managers need a quick way to see where patients come from, how long the
 - Helper sheets: doctor-to-department lookup, IF-based categories (cost, wait, stay), and date breakdowns (month, year, day)
 
 ## Overall Dashboard
-![Overall Dashboard](dashboard.png)
+![Overall Dashboard](dashboard.jpeg)
 
 ## KPI Cards
-![KPI Cards](kpi-cards.png)
+![KPI Cards](kpi-cards.jpeg)
 
 | KPI | Value |
 |---|---|
@@ -33,7 +33,7 @@ Hospital managers need a quick way to see where patients come from, how long the
 | Doctors | 500 |
 
 ## Charts
-![Charts](charts.png)
+![Charts](charts.jpeg)
 
 - **Patients by department:** 10 departments with similar volumes, from Gynecology (1,736 patients) to Oncology (1,573)
 - **Revenue by department:** Dermatology is highest ($8.64M) and Oncology lowest ($7.48M)
@@ -43,7 +43,7 @@ Hospital managers need a quick way to see where patients come from, how long the
 - **Outcome:** Recovered 11,253, Improved 3,338, Transferred 1,396, Deceased 396
 
 ## Slicers
-![Slicers](slicers.png)
+![Slicers](slicers.jpeg)
 
 Five slicers (Department, Gender, Insurance Type, Severity Level and Outcome) filter the whole dashboard at once, so any group of patients can be explored in a click.
 
